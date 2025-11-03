@@ -1,0 +1,9 @@
+export const HANDLE_CHANGE_INPUTS = 'HANDLE_CHANGE_INPUTS';
+export const SET_AGREE = 'SET_AGREE';
+export const SET_ERROR = 'SET_ERROR';
+export const NEXT_STEP = 'NEXT_STEP';
+export const PREV_STEP = 'PREV_STEP';
+
+export const FETCH_DATA_REQUEST = 'FETCH_DATA_REQUEST';
+export const FETCH_DATA_SUCCESS = 'FETCH_DATA_REQUEST';
+export const FETCH_DATA_FAILURE = 'FETCH_DATA_REQUEST';
